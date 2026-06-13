@@ -1,0 +1,7 @@
+requests
+beautifulsoup4
+feedparser
+playwright
+openai
+python-dotenv
+streamlit
